@@ -11,7 +11,7 @@ A beginner-friendly project that demonstrates how to **clean raw CSV data using 
 
 ## 📌 Table of Contents
 
-- [About the Project](#-about-the-project)
+- [About the Work](#-about-the-project)
 - [Repository Structure](#-repository-structure)
 - [Datasets](#-datasets)
 - [Getting Started](#-getting-started)
