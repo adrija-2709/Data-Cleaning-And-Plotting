@@ -24,7 +24,7 @@ A beginner-friendly project that demonstrates how to **clean raw CSV data using 
 
 ---
 
-## 📖 About the Project
+## 📖 About the Work
 
 Real-world data is rarely clean. This project walks through a basic data pre-processing and visualization workflow:
 
@@ -35,25 +35,40 @@ Real-world data is rarely clean. This project walks through a basic data pre-pro
 
 ## 📂 Repository Structure
 
+## Repository structure
+
 ```
 Data-Cleaning-And-Plotting/
-│
-├── NetflixClean.ipynb               # Cleans the Netflix dataset using Pandas
-├── Plotting_basic_LineGraphs.ipynb  # Basic line graph plotting with Matplotlib
-├── Plotting_BarCharts.ipynb         # Bar chart plotting with Matplotlib
-├── Untitled.ipynb                   # Practice / experimental notebook
-├── Untitled1.ipynb                  # Practice / experimental notebook
-│
-├── netflix1.csv                     # Raw Netflix dataset
-├── Cleaned_Data_CSV_Netflix.csv     # Cleaned Netflix dataset (CSV)
-├── Cleaned_Data_Excel.xlsx          # Cleaned dataset (Excel format)
-├── Sample_Record1.csv               # Sample dataset
-├── Sample_Record_idxF.csv           # Sample dataset (with custom index)
-├── Speed_Index.csv                  # Dataset used for plotting
-│
-├── LineGraph1.png                   # Output: line graph
-└── LineGraph2.png                   # Output: line graph
+├── NetflixClean.ipynb               # Netflix cleaning
+├── Plotting_BarCharts.ipynb         # FIFA bar charts
+├── Plotting_basic_LineGraphs.ipynb  # Gas price line graphs
+├── netflix1.csv                     # Raw Netflix data
+├── Cleaned_Data_CSV_Netflix.csv     # Cleaned Netflix data (CSV)
+├── Cleaned_Data_Excel.xlsx          # Cleaned Netflix data (Excel)
+├── Sample_Record1.csv               # Sample data
+├── Sample_Record_idxF.csv           # Sample data
+├── Speed_Index.csv                  # Sample data
+├── LineGraph1.png                   # Exported plot
+├── LineGraph2.png                   # Exported plot
+
 ```
+
+## What's inside
+
+| File | What it is |
+|------|------------|
+| `NetflixClean.ipynb` | Cleans the raw Netflix dataset (missing values, duplicates, data types, etc.) |
+| `Plotting_basic_LineGraphs.ipynb` | Line graph examples using the sample datasets |
+| `Plotting_BarCharts.ipynb` | Bar chart examples |
+| `netflix1.csv` | Raw Netflix dataset (input) |
+| `Cleaned_Data_CSV_Netflix.csv` | Cleaned dataset, saved as CSV (output) |
+| `Cleaned_Data_Excel.xlsx` | Cleaned dataset, saved as Excel (output) |
+| `Sample_Record1.csv`, `Sample_Record_idxF.csv`, `Speed_Index.csv` | Small sample datasets used for plotting practice |
+| `LineGraph1.png`, `LineGraph2.png` | Exported line graphs |
+| `Untitled.ipynb`, `Untitled1.ipynb` | Scratch notebooks for experiments |
+
+<!-- Add or remove rows if your notebooks differ from this. -->
+
 
 ## 📊 Datasets
 
@@ -116,6 +131,27 @@ Data-Cleaning-And-Plotting/
 - Fixing data types (`astype()`, `pd.to_datetime()`)
 - Exporting results with `to_csv()` and `to_excel()`
 
+### Typical plotting operations used with Matplotlib
+
+- Importing the library with `import matplotlib.pyplot as plt`
+- Creating line graphs with `plt.plot()` and bar charts with `plt.bar()` / `plt.barh()`
+- Setting the figure size and resolution with `plt.figure(figsize=(...), dpi=...)`
+- Adding titles and axis labels with `plt.title()`, `plt.xlabel()`, `plt.ylabel()`
+- Styling lines and bars (`color`, `linestyle`, `marker`, `linewidth`, `alpha`)
+- Plotting multiple series on one graph and labelling them with `label=` and `plt.legend()`
+- Customising ticks with `plt.xticks()` / `plt.yticks()` (e.g. `rotation=45`)
+- Setting axis limits with `plt.xlim()` / `plt.ylim()`
+- Adding a background grid with `plt.grid()`
+- Choosing a built-in look with `plt.style.use()`
+- Fixing overlapping labels with `plt.tight_layout()`
+- Saving plots with `plt.savefig()` and displaying them with `plt.show()`
+
+| Project | Plot type | Key Matplotlib functions |
+|---------|-----------|--------------------------|
+| Gas Prices | Line graph | `plt.plot()`, `plt.legend()`, `plt.savefig()` |
+| FIFA | Bar chart | `plt.bar()`, `plt.xticks()`, `plt.tight_layout()` |
+| Netflix | Plots from cleaned data | `plt.hist()`, `plt.bar()`, `plt.title()` |
+
 ## 🖼️ Sample Visualizations
 
 ### Line Graph 1
@@ -132,23 +168,27 @@ Data-Cleaning-And-Plotting/
 - **Jupyter Notebook** – interactive development
 - **OpenPyXL** – Excel file support
 
+## Sample output
+
+![Line Graph 1](LineGraph1.png)
+![Line Graph 2](LineGraph2.png)
+
+## What I learned
+
+- How to inspect and clean messy data with Pandas
+- Why consistent data types and handling of missing values matter
+- How to turn cleaned data into clear charts
+
 ## 🔮 Future Improvements
 
 - Rename the `Untitled` notebooks to meaningful names
 - Add more chart types (pie, histogram, scatter)
 - Add Seaborn / Plotly for richer visuals
 - Add a `requirements.txt` file
-- Perform deeper exploratory data analysis (EDA) on the Netflix dataset
+- Perform deeper exploratory data analysis (EDA) on the Netflix, FIFA and Gas Prices dataset
 
-## 🤝 Contributing
 
-Contributions, issues, and feature requests are welcome!
 
-1. Fork the repository
-2. Create a branch (`git checkout -b feature/your-feature`)
-3. Commit your changes (`git commit -m "Add your feature"`)
-4. Push to the branch (`git push origin feature/your-feature`)
-5. Open a Pull Request
 
 ## 👩‍💻 Author
 
@@ -157,4 +197,3 @@ Contributions, issues, and feature requests are welcome!
 
 ---
 
-⭐ If you found this helpful, consider giving the repo a star!
