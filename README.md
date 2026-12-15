@@ -65,7 +65,6 @@ Data-Cleaning-And-Plotting/
 | `Cleaned_Data_Excel.xlsx` | Cleaned dataset, saved as Excel (output) |
 | `Sample_Record1.csv`, `Sample_Record_idxF.csv`, `Speed_Index.csv` | Small sample datasets used for plotting practice |
 | `LineGraph1.png`, `LineGraph2.png` | Exported line graphs |
-| `Untitled.ipynb`, `Untitled1.ipynb` | Scratch notebooks for experiments |
 
 <!-- Add or remove rows if your notebooks differ from this. -->
 
@@ -121,7 +120,7 @@ Data-Cleaning-And-Plotting/
 | **NetflixClean.ipynb** | Loads `netflix1.csv`, cleans it with Pandas, and saves the cleaned output as CSV and Excel |
 | **Plotting_basic_LineGraphs.ipynb** | Creates basic line graphs using Matplotlib |
 | **Plotting_BarCharts.ipynb** | Creates bar charts using Matplotlib |
-| **Untitled.ipynb / Untitled1.ipynb** | Practice notebooks for experimenting with Pandas and Matplotlib |
+| **Untitled1.ipynb** | Practice notebooks for experimenting with Pandas and Matplotlib |
 
 ### Typical cleaning operations used with Pandas
 
